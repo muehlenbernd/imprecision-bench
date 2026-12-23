@@ -61,7 +61,7 @@ The benchmark supports two evaluation tasks:
 
 | Property | Value |
 |----------|-------|
-| Size | 475 items, 312 unique speakers |
+| Size | 475 items (one production per participant) |
 | Conditions | 12 clock states × 2 contexts (police / neighbor) |
 | Language | English |
 | Modalities | Clock images (PNG) + two textual clock descriptions (hour-mark and minute-mark formats) |
